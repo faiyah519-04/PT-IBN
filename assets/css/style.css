@@ -1,0 +1,729 @@
+/* =================================
+   PT ISTIFAIYAH BERKAH NUSANTARA
+   PREMIUM STYLE
+================================= */
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+html{
+    scroll-behavior:smooth;
+}
+
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:#061b27;
+    color:white;
+    overflow-x:hidden;
+
+}
+
+
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+
+
+/* ======================
+NAVBAR
+====================== */
+
+
+header{
+
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:999;
+
+}
+
+
+
+.navbar{
+
+    height:90px;
+    padding:0 8%;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+
+    background:rgba(6,27,39,.65);
+    backdrop-filter:blur(15px);
+
+}
+
+
+
+
+.logo{
+
+    font-size:30px;
+    font-weight:800;
+    letter-spacing:2px;
+
+}
+
+
+
+.logo span{
+
+    color:#d4af37;
+
+}
+
+
+
+
+
+.nav-menu{
+
+    display:flex;
+    gap:35px;
+    list-style:none;
+
+}
+
+
+
+
+.nav-menu a{
+
+    font-weight:500;
+    transition:.3s;
+
+}
+
+
+
+.nav-menu a:hover{
+
+    color:#d4af37;
+
+}
+
+
+
+
+.nav-btn{
+
+
+    background:#d4af37;
+    color:#000;
+
+    padding:13px 25px;
+
+    border-radius:50px;
+
+    font-weight:700;
+
+    transition:.3s;
+
+}
+
+
+
+.nav-btn:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+
+
+/* ======================
+HERO
+====================== */
+
+
+.hero{
+
+
+    min-height:100vh;
+
+    padding:160px 8% 80px;
+
+
+    background:
+
+    radial-gradient(
+    circle at top right,
+    #0b6e4f,
+    transparent 40%
+    ),
+
+    linear-gradient(
+    135deg,
+    #061b27,
+    #0f3d56
+    );
+
+
+}
+
+
+
+
+.hero-container{
+
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:70px;
+
+    align-items:center;
+
+
+}
+
+
+
+
+.small-title{
+
+    color:#d4af37;
+
+    letter-spacing:3px;
+
+    margin-bottom:20px;
+
+    font-size:14px;
+
+}
+
+
+
+
+
+.hero h1{
+
+
+    font-size:70px;
+
+    line-height:1.1;
+
+    font-weight:800;
+
+
+}
+
+
+
+
+
+.hero h1 span{
+
+    color:#d4af37;
+
+}
+
+
+
+
+
+.hero-text p{
+
+
+    color:#ddd;
+
+    margin:25px 0;
+
+    max-width:600px;
+
+    font-size:18px;
+
+}
+
+
+
+
+.hero-button{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+
+
+
+.btn-primary,
+.btn-outline{
+
+
+    padding:15px 32px;
+
+    border-radius:50px;
+
+    transition:.3s;
+
+    display:inline-block;
+
+}
+
+
+
+.btn-primary{
+
+    background:#d4af37;
+
+    color:#000;
+
+    font-weight:700;
+
+}
+
+
+
+
+.btn-outline{
+
+    border:2px solid white;
+
+}
+
+
+
+
+
+.btn-primary:hover,
+.btn-outline:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+
+
+
+/* HERO CARD */
+
+
+.hero-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+
+
+
+.card-glass{
+
+
+    padding:40px;
+
+    border-radius:25px;
+
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(20px);
+
+
+    border:1px solid rgba(255,255,255,.2);
+
+
+    animation:float 4s infinite;
+
+
+}
+
+
+
+
+.card-glass i{
+
+    font-size:45px;
+
+    color:#d4af37;
+
+    margin-bottom:15px;
+
+}
+
+
+
+
+@keyframes float{
+
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+
+}
+
+
+
+
+
+/* ======================
+STAT
+====================== */
+
+
+.stats{
+
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    padding:70px 10%;
+
+    text-align:center;
+
+    background:#03131c;
+
+
+}
+
+
+
+
+
+.stats h2{
+
+
+    color:#d4af37;
+
+    font-size:45px;
+
+}
+
+
+
+
+
+.stats p{
+
+    color:#ccc;
+
+}
+
+
+
+
+
+
+/* ======================
+SECTION
+====================== */
+
+
+.section{
+
+    padding:100px 8%;
+
+    text-align:center;
+
+}
+
+
+
+
+.section h2{
+
+    font-size:40px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+.section>p{
+
+    color:#ccc;
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+
+
+
+
+
+.grid{
+
+
+    margin-top:60px;
+
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+
+    gap:30px;
+
+
+}
+
+
+
+
+.box{
+
+
+    padding:40px;
+
+
+    border-radius:25px;
+
+
+    background:rgba(255,255,255,.08);
+
+
+    backdrop-filter:blur(15px);
+
+
+    transition:.4s;
+
+
+}
+
+
+
+
+.box:hover{
+
+    transform:translateY(-15px);
+
+    background:#0b6e4f;
+
+
+}
+
+
+
+
+
+.box i{
+
+
+    font-size:45px;
+
+    color:#d4af37;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+
+/* ======================
+FOOTER
+====================== */
+
+
+footer{
+
+
+    background:#020b10;
+
+    padding:50px;
+
+    text-align:center;
+
+}
+
+
+
+footer h3{
+
+    margin-bottom:15px;
+
+}
+
+
+footer p{
+
+    color:#aaa;
+
+}
+
+
+
+
+/* ======================
+RESPONSIVE
+====================== */
+
+
+@media(max-width:900px){
+
+
+
+.nav-menu{
+
+display:none;
+
+}
+
+
+
+.hero-container,
+.grid,
+.stats{
+
+grid-template-columns:1fr;
+
+}
+
+
+
+.hero h1{
+
+font-size:45px;
+
+}
+
+
+
+.hero{
+
+text-align:center;
+
+}
+
+
+
+.hero-button{
+
+justify-content:center;
+
+}
+.input{
+
+width:100%;
+padding:15px;
+margin:10px 0;
+
+border-radius:15px;
+border:none;
+
+background:white;
+color:#111;
+
+font-family:Poppins;
+
+}
+
+
+textarea.input{
+
+height:120px;
+resize:none;
+
+}
+
+
+form button{
+
+border:none;
+cursor:pointer;
+
+}
+
+
+
+.wa{
+
+position:fixed;
+
+right:25px;
+bottom:25px;
+
+width:60px;
+height:60px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+
+background:#25d366;
+
+border-radius:50%;
+
+font-size:30px;
+
+color:white;
+
+z-index:999;
+
+box-shadow:0 10px 30px #0005;
+
+}
+/* FIX HALAMAN INTERNAL */
+
+body{
+    min-height:100vh;
+}
+
+
+.hero,
+.section,
+footer{
+    display:block;
+    visibility:visible;
+    opacity:1;
+}
+
+
+.hero-container,
+.grid,
+.hero-text,
+.hero-card,
+.box,
+.card-glass{
+    visibility:visible;
+    opacity:1;
+}
+
+
+}
+.card-glass{
+    display: block;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card-glass:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,.3);
+}
